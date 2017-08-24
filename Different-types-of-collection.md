@@ -11,5 +11,5 @@
       1. stack 
       2. queue   
    4. specialized collections(very special proposes)   
-      1. hybrid dictionary 
+      1. hybrid dictionary (start as a list after that it became a hash table) 
       2. ....
