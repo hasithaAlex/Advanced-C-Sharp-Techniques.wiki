@@ -5,5 +5,11 @@
       1. Array
       2. List
    2. key value pair 
-   3. priertice collections  
-   4. specialized collections   
+      1. hash table
+      2. sorted list
+   3. priertice collections
+      1. stack 
+      2. queue   
+   4. specialized collections(very special proposes)   
+      1. hybrid dictionary 
+      2. ....
