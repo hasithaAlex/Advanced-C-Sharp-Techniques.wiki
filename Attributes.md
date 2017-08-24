@@ -14,8 +14,8 @@ public class Utilities : System.Web.Services.WebService
 Adding the WebMethod attribute makes the .NET Framework automatically take care of the XML/SOAP interchange necessary to call this function. Calling this Web service retrieves the following value:
 
 <pre>
-<?xml version="1.0" encoding="utf-8" ?>
-<string xmlns="http://tempuri.org/">7:26 PM</string>
+"<?xml version="1.0" encoding="utf-8" ?>"
+"<string xmlns="http://tempuri.org/">7:26 PM</string>"
 </pre>
 
 In the following example, the Employee class is marked as serializable by adding the SerializableAttribute attribute. While the Salary field is marked as public, it will not be serialized as it is marked with the NonSerializedAttribute attribute.
