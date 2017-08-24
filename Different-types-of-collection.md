@@ -2,8 +2,8 @@
 
 * C# collection 
    1. index based
-      Array
-      List
+      1. Array
+      2. List
    2. key value pair 
    3. priertice collections  
    4. specialized collections   
