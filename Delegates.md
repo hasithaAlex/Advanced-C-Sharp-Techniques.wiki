@@ -27,7 +27,4 @@ Where the signature of DoWork is:
 <pre>public static long DoWork(string name)</pre>
 
 
-<video width="400" controls>
-  <source src="https://www.youtube.com/watch?v=ifbYA8hyvjc" type="video/mp4">
-  Your browser does not support HTML5 video.
-</video>
+https://www.youtube.com/watch?v=ifbYA8hyvjc
