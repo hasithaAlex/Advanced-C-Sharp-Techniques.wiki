@@ -25,3 +25,5 @@ d = DoWork;  // set the delegate to refer to the DoWork method
 
 Where the signature of DoWork is:
 <pre>public static long DoWork(string name)</pre>
+
+https://www.youtube.com/watch?v=ifbYA8hyvjc
