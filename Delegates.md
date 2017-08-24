@@ -2,12 +2,13 @@
 
 * Java does not provide any construct with the functionality of a function pointer, but C# does. Through the use of the Delegate class, a delegate instance encapsulates a method that is a callable entity.
 
-* For instance methods, the delegate consists of an instance of the containing class and a method on the instance. * For static methods, a callable entity consists of a class and a static method on the class. Thus, a delegate can be used to invoke a function of any object, and delegates are object-oriented, type- safe, and secure.
+* For instance methods, the delegate consists of an instance of the containing class and a method on the instance. 
+* For static methods, a callable entity consists of a class and a static method on the class. Thus, a delegate can be used to invoke a function of any object, and delegates are object-oriented, type- safe, and secure.
 
 There are three steps for defining and using delegates:
-1.     Declaration
-1.     Instantiation
-1.     Invocation
+1.      Declaration
+1.      Instantiation
+1.      Invocation
 
 * You declare a delegate with the following syntax:
 <pre>delegate void Del1();</pre>
