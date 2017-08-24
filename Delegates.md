@@ -26,4 +26,8 @@ d = DoWork;  // set the delegate to refer to the DoWork method
 Where the signature of DoWork is:
 <pre>public static long DoWork(string name)</pre>
 
-https://www.youtube.com/watch?v=ifbYA8hyvjc
+
+<video width="400" controls>
+  <source src="https://www.youtube.com/watch?v=ifbYA8hyvjc" type="video/mp4">
+  Your browser does not support HTML5 video.
+</video>
